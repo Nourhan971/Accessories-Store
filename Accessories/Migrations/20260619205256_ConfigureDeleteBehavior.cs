@@ -5,7 +5,7 @@
 namespace Accessories.Migrations
 {
     /// <inheritdoc />
-    public partial class DeleteBehavior : Migration
+    public partial class ConfigureDeleteBehavior : Migration
     {
         /// <inheritdoc />
         protected override void Up(MigrationBuilder migrationBuilder)

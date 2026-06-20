@@ -12,8 +12,8 @@ using Npgsql.EntityFrameworkCore.PostgreSQL.Metadata;
 namespace Accessories.Migrations
 {
     [DbContext(typeof(ApplicationDbContext))]
-    [Migration("20260619032722_DeleteBehavior")]
-    partial class DeleteBehavior
+    [Migration("20260619205256_ConfigureDeleteBehavior")]
+    partial class ConfigureDeleteBehavior
     {
         /// <inheritdoc />
         protected override void BuildTargetModel(ModelBuilder modelBuilder)

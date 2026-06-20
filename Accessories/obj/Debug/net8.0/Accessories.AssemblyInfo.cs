@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Accessories")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b28a3784f9c1dc8320fd5f64fd4b377a3e5f5e38")]
 [assembly: System.Reflection.AssemblyProductAttribute("Accessories")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Accessories")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -1,12 +1,105 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "E:\\Accessories\\Accessories\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Accessories\\Accessories\\Accessories\\Migrations\\20260619205256_ConfigureDeleteBehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Accessories\\Migrations\\20260619205256_ConfigureDeleteBehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8B8740B-B1FC-DD32-A487-FCC55BBEF713}|Accessories\\Accessories.csproj|e:\\accessories\\accessories\\accessories\\data\\configurations\\categoryconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8B8740B-B1FC-DD32-A487-FCC55BBEF713}|Accessories\\Accessories.csproj|solutionrelative:accessories\\data\\configurations\\categoryconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8B8740B-B1FC-DD32-A487-FCC55BBEF713}|Accessories\\Accessories.csproj|e:\\accessories\\accessories\\accessories\\data\\configurations\\departmentconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8B8740B-B1FC-DD32-A487-FCC55BBEF713}|Accessories\\Accessories.csproj|solutionrelative:accessories\\data\\configurations\\departmentconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8B8740B-B1FC-DD32-A487-FCC55BBEF713}|Accessories\\Accessories.csproj|e:\\accessories\\accessories\\accessories\\data\\configurations\\orderconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8B8740B-B1FC-DD32-A487-FCC55BBEF713}|Accessories\\Accessories.csproj|solutionrelative:accessories\\data\\configurations\\orderconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8B8740B-B1FC-DD32-A487-FCC55BBEF713}|Accessories\\Accessories.csproj|e:\\accessories\\accessories\\accessories\\data\\configurations\\orderitemconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8B8740B-B1FC-DD32-A487-FCC55BBEF713}|Accessories\\Accessories.csproj|solutionrelative:accessories\\data\\configurations\\orderitemconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20260619205256_ConfigureDeleteBehavior.cs",
+              "DocumentMoniker": "E:\\Accessories\\Accessories\\Accessories\\Migrations\\20260619205256_ConfigureDeleteBehavior.cs",
+              "RelativeDocumentMoniker": "Accessories\\Migrations\\20260619205256_ConfigureDeleteBehavior.cs",
+              "ToolTip": "E:\\Accessories\\Accessories\\Accessories\\Migrations\\20260619205256_ConfigureDeleteBehavior.cs",
+              "RelativeToolTip": "Accessories\\Migrations\\20260619205256_ConfigureDeleteBehavior.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T20:52:56.503Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CategoryConfiguration.cs",
+              "DocumentMoniker": "E:\\Accessories\\Accessories\\Accessories\\Data\\Configurations\\CategoryConfiguration.cs",
+              "RelativeDocumentMoniker": "Accessories\\Data\\Configurations\\CategoryConfiguration.cs",
+              "ToolTip": "E:\\Accessories\\Accessories\\Accessories\\Data\\Configurations\\CategoryConfiguration.cs",
+              "RelativeToolTip": "Accessories\\Data\\Configurations\\CategoryConfiguration.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T20:51:44.045Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DepartmentConfiguration.cs",
+              "DocumentMoniker": "E:\\Accessories\\Accessories\\Accessories\\Data\\Configurations\\DepartmentConfiguration.cs",
+              "RelativeDocumentMoniker": "Accessories\\Data\\Configurations\\DepartmentConfiguration.cs",
+              "ToolTip": "E:\\Accessories\\Accessories\\Accessories\\Data\\Configurations\\DepartmentConfiguration.cs",
+              "RelativeToolTip": "Accessories\\Data\\Configurations\\DepartmentConfiguration.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA8AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T20:51:31.229Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OrderConfiguration.cs",
+              "DocumentMoniker": "E:\\Accessories\\Accessories\\Accessories\\Data\\Configurations\\OrderConfiguration.cs",
+              "RelativeDocumentMoniker": "Accessories\\Data\\Configurations\\OrderConfiguration.cs",
+              "ToolTip": "E:\\Accessories\\Accessories\\Accessories\\Data\\Configurations\\OrderConfiguration.cs",
+              "RelativeToolTip": "Accessories\\Data\\Configurations\\OrderConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T20:51:23.409Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OrderItemConfiguration.cs",
+              "DocumentMoniker": "E:\\Accessories\\Accessories\\Accessories\\Data\\Configurations\\OrderItemConfiguration.cs",
+              "RelativeDocumentMoniker": "Accessories\\Data\\Configurations\\OrderItemConfiguration.cs",
+              "ToolTip": "E:\\Accessories\\Accessories\\Accessories\\Data\\Configurations\\OrderItemConfiguration.cs",
+              "RelativeToolTip": "Accessories\\Data\\Configurations\\OrderItemConfiguration.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAwAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T20:51:13.231Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
     }
   ]
 }

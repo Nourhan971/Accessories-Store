@@ -106,3 +106,4 @@ E:\Accessories\Accessories\Accessories\obj\Debug\net8.0\refint\Accessories.dll
 E:\Accessories\Accessories\Accessories\obj\Debug\net8.0\Accessories.pdb
 E:\Accessories\Accessories\Accessories\obj\Debug\net8.0\Accessories.genruntimeconfig.cache
 E:\Accessories\Accessories\Accessories\obj\Debug\net8.0\ref\Accessories.dll
+E:\Accessories\Accessories\Accessories\obj\Debug\net8.0\Accessories.sourcelink.json
