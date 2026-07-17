@@ -4,8 +4,7 @@
     {
         public int Id { get; set; }
         public string Name { get; set; } = string.Empty;
-        public int DepartmentId { get; set; }
-        public Department Department { get; set; } = null!;
         public ICollection<Product> Products { get; set; } = new List<Product>();
+        public ICollection<DepartmentCategory> DepartmentCategories { get; set; } = new List<DepartmentCategory>();
     }
 }

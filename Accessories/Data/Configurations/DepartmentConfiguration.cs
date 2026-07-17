@@ -9,10 +9,8 @@ namespace Accessories.Data.Configurations
         public void Configure(EntityTypeBuilder<Department> builder)
         {
             builder.HasMany(d => d.Products)
-                .WithOne(p => p.Department);
-
-            builder.HasMany(d => d.Categories)
-                .WithOne(c => c.Department)
+                .WithOne(p => p.Department)
+                .HasForeignKey(p => p.DepartmentId)
                 .OnDelete(DeleteBehavior.Restrict);
 
             builder.Property(d => d.Name)

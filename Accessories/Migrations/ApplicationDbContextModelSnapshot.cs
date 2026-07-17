@@ -30,18 +30,45 @@ namespace Accessories.Migrations
 
                     NpgsqlPropertyBuilderExtensions.UseIdentityByDefaultColumn(b.Property<int>("Id"));
 
-                    b.Property<int>("DepartmentId")
-                        .HasColumnType("integer");
-
                     b.Property<string>("Name")
                         .IsRequired()
                         .HasColumnType("text");
 
                     b.HasKey("Id");
 
-                    b.HasIndex("DepartmentId");
-
                     b.ToTable("Category");
+
+                    b.HasData(
+                        new
+                        {
+                            Id = 1,
+                            Name = "Rings"
+                        },
+                        new
+                        {
+                            Id = 2,
+                            Name = "Peircings"
+                        },
+                        new
+                        {
+                            Id = 3,
+                            Name = "Earrings"
+                        },
+                        new
+                        {
+                            Id = 4,
+                            Name = "Necklaces"
+                        },
+                        new
+                        {
+                            Id = 5,
+                            Name = "Bracelets"
+                        },
+                        new
+                        {
+                            Id = 6,
+                            Name = "Watches"
+                        });
                 });
 
             modelBuilder.Entity("Accessories.Models.Department", b =>
@@ -59,6 +86,75 @@ namespace Accessories.Migrations
                     b.HasKey("Id");
 
                     b.ToTable("Department");
+
+                    b.HasData(
+                        new
+                        {
+                            Id = 1,
+                            Name = "Men"
+                        },
+                        new
+                        {
+                            Id = 2,
+                            Name = "Women"
+                        });
+                });
+
+            modelBuilder.Entity("Accessories.Models.DepartmentCategory", b =>
+                {
+                    b.Property<int>("DepartmentId")
+                        .HasColumnType("integer");
+
+                    b.Property<int>("CategoryId")
+                        .HasColumnType("integer");
+
+                    b.HasKey("DepartmentId", "CategoryId");
+
+                    b.HasIndex("CategoryId");
+
+                    b.ToTable("DepartmentCategory");
+
+                    b.HasData(
+                        new
+                        {
+                            DepartmentId = 2,
+                            CategoryId = 1
+                        },
+                        new
+                        {
+                            DepartmentId = 1,
+                            CategoryId = 2
+                        },
+                        new
+                        {
+                            DepartmentId = 2,
+                            CategoryId = 3
+                        },
+                        new
+                        {
+                            DepartmentId = 2,
+                            CategoryId = 4
+                        },
+                        new
+                        {
+                            DepartmentId = 1,
+                            CategoryId = 5
+                        },
+                        new
+                        {
+                            DepartmentId = 2,
+                            CategoryId = 5
+                        },
+                        new
+                        {
+                            DepartmentId = 1,
+                            CategoryId = 6
+                        },
+                        new
+                        {
+                            DepartmentId = 2,
+                            CategoryId = 6
+                        });
                 });
 
             modelBuilder.Entity("Accessories.Models.Order", b =>
@@ -86,11 +182,9 @@ namespace Accessories.Migrations
                         .IsRequired()
                         .HasColumnType("text");
 
-                    b.Property<int>("CustomerPhone")
-                        .HasColumnType("integer");
-
-                    b.Property<int>("ProductId")
-                        .HasColumnType("integer");
+                    b.Property<string>("CustomerPhone")
+                        .IsRequired()
+                        .HasColumnType("text");
 
                     b.Property<int>("Status")
                         .ValueGeneratedOnAdd()
@@ -175,13 +269,21 @@ namespace Accessories.Migrations
                     b.ToTable("Product");
                 });
 
-            modelBuilder.Entity("Accessories.Models.Category", b =>
+            modelBuilder.Entity("Accessories.Models.DepartmentCategory", b =>
                 {
+                    b.HasOne("Accessories.Models.Category", "Category")
+                        .WithMany("DepartmentCategories")
+                        .HasForeignKey("CategoryId")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
                     b.HasOne("Accessories.Models.Department", "Department")
-                        .WithMany("Categories")
+                        .WithMany("DepartmentCategories")
                         .HasForeignKey("DepartmentId")
                         .OnDelete(DeleteBehavior.Restrict)
                         .IsRequired();
+
+                    b.Navigation("Category");
 
                     b.Navigation("Department");
                 });
@@ -216,7 +318,7 @@ namespace Accessories.Migrations
                     b.HasOne("Accessories.Models.Department", "Department")
                         .WithMany("Products")
                         .HasForeignKey("DepartmentId")
-                        .OnDelete(DeleteBehavior.Cascade)
+                        .OnDelete(DeleteBehavior.Restrict)
                         .IsRequired();
 
                     b.Navigation("Category");
@@ -226,12 +328,14 @@ namespace Accessories.Migrations
 
             modelBuilder.Entity("Accessories.Models.Category", b =>
                 {
+                    b.Navigation("DepartmentCategories");
+
                     b.Navigation("Products");
                 });
 
             modelBuilder.Entity("Accessories.Models.Department", b =>
                 {
-                    b.Navigation("Categories");
+                    b.Navigation("DepartmentCategories");
 
                     b.Navigation("Products");
                 });
