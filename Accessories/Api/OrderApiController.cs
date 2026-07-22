@@ -1,4 +1,6 @@
 ﻿using Accessories.Data;
+using Accessories.DTOs;
+using Accessories.Mapprs;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
@@ -19,19 +21,24 @@ namespace Accessories.Api
         public async Task<IActionResult> GetAllOrders()
         {
             var orders = await _context.Order.ToListAsync();
-            return Ok(orders);
+            var ordersDTO = orders.Select(OrderMapper.MapToDTO).ToList();
+            return Ok(ordersDTO);
         }
 
-        [HttpGet("{id}")]
-        public async Task<IActionResult> GetOrderById(int id)
+        [HttpPut("{id}")]
+        public async Task<IActionResult> UpdateOrderStatus (int id, [FromBody] UpdateStatusDTO dto)
         {
-            var order = await _context.Order
-                .Include(o => o.OrderItems)
-                .ThenInclude(oi => oi.Product)
-                .FirstOrDefaultAsync(o => o.Id == id);
+            if(!ModelState.IsValid)
+                return BadRequest(ModelState);
+
+            var order = await _context.Order.FindAsync(id);
+
             if (order == null)
                 return NotFound();
-            return Ok(order);
+
+            UpdateStatusMapper.MapToOrderStatus(order, dto);
+            await _context.SaveChangesAsync();
+            return NoContent();
         }
 
     }
