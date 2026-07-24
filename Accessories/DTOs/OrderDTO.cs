@@ -10,6 +10,7 @@ namespace Accessories.DTOs
         public string CustomerPhone { get; set; } = string.Empty;
         public DateTime CreatedAt { get; set; }
         public OrderStatus Status { get; set; }
+        public ICollection<OrderItemDTO> OrderItemDTO { get; set; } = new List<OrderItemDTO>();
 
     }
 }
