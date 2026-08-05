@@ -1,11 +1,11 @@
 ﻿using Accessories.Data;
-using Accessories.DTOs;
-using Accessories.Mapprs;
+using Accessories.DTOs.Admin;
+using Accessories.Mapprs.Admin;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 
-namespace Accessories.Api
+namespace Accessories.Controllers.Api.Admin
 {
     [Route("api/[controller]")]
     [ApiController]

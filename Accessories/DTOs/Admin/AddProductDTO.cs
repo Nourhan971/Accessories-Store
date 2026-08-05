@@ -1,6 +1,6 @@
-﻿namespace Accessories.DTOs
+﻿namespace Accessories.DTOs.Admin
 {
-    public class UpdateProductDTO
+    public class AddProductDTO
     {
         public string Name { get; set; } = string.Empty;
         public decimal Price { get; set; }

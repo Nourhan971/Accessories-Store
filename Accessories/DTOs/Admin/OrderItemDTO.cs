@@ -1,4 +1,4 @@
-﻿namespace Accessories.DTOs
+﻿namespace Accessories.DTOs.Admin
 {
     public class OrderItemDTO
     {

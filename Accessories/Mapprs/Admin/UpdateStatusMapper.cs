@@ -1,7 +1,7 @@
-﻿using Accessories.DTOs;
+﻿using Accessories.DTOs.Admin;
 using Accessories.Models;
 
-namespace Accessories.Mapprs
+namespace Accessories.Mapprs.Admin
 {
     public class UpdateStatusMapper
     {

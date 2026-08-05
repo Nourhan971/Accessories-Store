@@ -1,6 +1,6 @@
 ﻿using Accessories.Enums;
 
-namespace Accessories.DTOs
+namespace Accessories.DTOs.Admin
 {
     public class OrderDTO
     {

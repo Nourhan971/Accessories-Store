@@ -1,7 +1,7 @@
 ﻿using Accessories.Enums;
 using Accessories.Models;
 
-namespace Accessories.DTOs
+namespace Accessories.DTOs.Admin
 {
     public class OrderDetailsDTO
     {

@@ -1,7 +1,7 @@
 ﻿using Accessories.Data;
 using Microsoft.AspNetCore.Mvc;
 
-namespace Accessories.Controllers
+namespace Accessories.Controllers.MVC
 {
     public class CategoryController : Controller
     {

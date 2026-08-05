@@ -2,7 +2,7 @@
 using Accessories.Models;
 using Microsoft.AspNetCore.Mvc;
 
-namespace Accessories.Controllers
+namespace Accessories.Controllers.MVC
 {
     [ApiController]
     [Route("api/[controller]")]
