@@ -5,7 +5,7 @@ namespace Accessories.Mapprs.Admin
 {
     public class ProductMapper
     {
-        public static Product MapToProduct (AddProductDTO dto)
+        public static Product MapToDTO (AddProductDTO dto)
         {
             return new Product
             {

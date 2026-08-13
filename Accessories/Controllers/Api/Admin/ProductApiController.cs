@@ -46,7 +46,7 @@ namespace Accessories.Controllers.Api.Admin
                 return BadRequest(ModelState);
             }
             
-            var product = ProductMapper.MapToProduct(dto);
+            var product = ProductMapper.MapToDTO(dto);
 
             await _context.Product.AddAsync(product);
             await _context.SaveChangesAsync();
