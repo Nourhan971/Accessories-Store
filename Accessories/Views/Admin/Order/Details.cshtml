@@ -1,0 +1,157 @@
+﻿@model Accessories.DTOs.Admin.OrderDetailsDTO
+
+@{
+    ViewData["Title"] = $"Order #{Model.Id}";
+}
+
+<div class="order-details-page">
+
+    <div class="order-details-header">
+
+        <div>
+            <h1>Order #@Model.Id</h1>
+
+            <p>
+                @Model.CreatedAt.ToLocalTime().ToString("dd MMM yyyy, hh:mm tt")
+            </p>
+        </div>
+
+        <a asp-action="Index"
+           class="btn btn-secondary">
+            Back to Orders
+        </a>
+
+    </div>
+
+
+    <div class="order-details-grid">
+
+        <div class="order-details-card">
+
+            <h2>Customer Information</h2>
+
+            <div class="detail-row">
+                <span class="detail-label">
+                    Name
+                </span>
+
+                <span>
+                    @Model.CustomerName
+                </span>
+            </div>
+
+            <div class="detail-row">
+                <span class="detail-label">
+                    Email
+                </span>
+
+                <span>
+                    @Model.CustomerEmail
+                </span>
+            </div>
+
+            <div class="detail-row">
+                <span class="detail-label">
+                    Phone
+                </span>
+
+                <span>
+                    @Model.CustomerPhone
+                </span>
+            </div>
+
+            <div class="detail-row">
+                <span class="detail-label">
+                    Location
+                </span>
+
+                <span>
+                    @Model.CustomerLocation
+                </span>
+            </div>
+
+        </div>
+
+
+        <div class="order-details-card">
+
+            <h2>Order Summary</h2>
+
+            <div class="detail-row">
+
+                <span class="detail-label">
+                    Order ID
+                </span>
+
+                <span>
+                    #@Model.Id
+                </span>
+
+            </div>
+
+            <div class="detail-row">
+
+                <span class="detail-label">
+                    Date
+                </span>
+
+                <span>
+                    @Model.CreatedAt.ToLocalTime().ToString("dd MMM yyyy, hh:mm tt")
+                </span>
+
+            </div>
+
+            <div class="detail-row total-row">
+
+                <span class="detail-label">
+                    Total
+                </span>
+
+                <strong>
+                    @Model.TotalPrice EGP
+                </strong>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="order-details-card products-card">
+
+        <h2>Products</h2>
+
+        <div class="order-products">
+
+            @foreach (var item in Model.OrderItemDTOs)
+            {
+                <div class="order-product">
+
+                    <h3>
+                        @item.ProductName
+                    </h3>
+
+                    <div class="product-detail">
+                        <span>Quantity</span>
+                        <span>@item.Quantity</span>
+                    </div>
+
+                    <div class="product-detail">
+                        <span>Price</span>
+                        <span>@item.Price EGP</span>
+                    </div>
+
+                    <div class="product-detail">
+                        <span>Subtotal</span>
+                        <span>@(item.Price * item.Quantity) EGP</span>
+                    </div>
+
+                </div>
+            }
+
+        </div>
+
+    </div>
+
+</div>

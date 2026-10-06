@@ -2,6 +2,7 @@
 using Accessories.DTOs.Admin;
 using Accessories.Mapprs;
 using Accessories.Mapprs.Admin;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
@@ -10,6 +11,7 @@ namespace Accessories.Controllers.Api.Admin
 {
     [Route("api/admin/[controller]")]
     [ApiController]
+    [Authorize(Roles = "Admin")]
     public class ProductApiController : ControllerBase
     {
         private readonly ApplicationDbContext _context;

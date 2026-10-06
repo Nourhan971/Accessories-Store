@@ -13,6 +13,7 @@ namespace Accessories.Mapprs.Admin
             product.Material = dto.Material;
             product.DepartmentId = dto.DepartmentId;
             product.CategoryId = dto.CategoryId;
+            product.ImageUrl = dto.ImageUrl;
         }
     }
 }

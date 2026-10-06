@@ -14,7 +14,8 @@ namespace Accessories.Mapprs.Admin
                 Description = dto.Description,
                 Material = dto.Material,
                 DepartmentId = dto.DepartmentId,
-                CategoryId = dto.CategoryId
+                CategoryId = dto.CategoryId,
+                ImageUrl = dto.ImageUrl
             };
         }
     }

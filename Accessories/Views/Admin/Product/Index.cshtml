@@ -1,0 +1,82 @@
+﻿@model IEnumerable<Accessories.Models.Product>
+
+@{
+    ViewData["Title"] = "Products";
+}
+
+<div class="products-page">
+
+    <div class="products-header">
+        <h1>Products</h1>
+
+        <a asp-controller="Product"
+           asp-action="Create"
+           class="btn btn-primary">
+            Add Product
+        </a>
+    </div>
+
+    <div class="products-grid">
+
+        @foreach (var product in Model)
+        {
+            <div class="product-card">
+
+                <div class="product-image">
+
+                    @if (!string.IsNullOrEmpty(product.ImageUrl))
+                    {
+                        <img src="@product.ImageUrl"
+                             alt="@product.Name" />
+                    }
+                    else
+                    {
+                        <div class="no-image">
+                            No Image
+                        </div>
+                    }
+
+                </div>
+
+                <div class="product-info">
+
+                    <h2>@product.Name</h2>
+
+                    <p class="product-price">
+                        @product.Price EGP
+                    </p>
+
+                    <p class="product-material">
+                        Material: @product.Material
+                    </p>
+
+                    <p class="product-description">
+                        @product.Description
+                    </p>
+
+                    <div class="product-actions">
+
+                        <a asp-controller="Product"
+                           asp-action="Edit"
+                           asp-route-id="@product.Id"
+                           class="btn btn-edit">
+                            Edit
+                        </a>
+
+                        <a asp-controller="Product"
+                           asp-action="Delete"
+                           asp-route-id="@product.Id"
+                           class="btn btn-delete">
+                            Delete
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+        }
+
+    </div>
+
+</div>

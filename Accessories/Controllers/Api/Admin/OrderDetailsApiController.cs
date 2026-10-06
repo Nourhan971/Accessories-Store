@@ -1,13 +1,15 @@
 ﻿using Accessories.Data;
 using Accessories.Mapprs.Admin;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 
 namespace Accessories.Api
 {
-    [Route("api/[controller]")]
+    [Route("api/admin/[controller]")]
     [ApiController]
+    [Authorize(Roles = "Admin")]
     public class OrderDetailsApiController : ControllerBase
     {
         private readonly ApplicationDbContext _context;
